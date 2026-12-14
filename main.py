@@ -5,6 +5,7 @@ no network and reads the result from /output/entry.txt. The line is
 fixed and deterministic: the same 131 characters on every run.
 """
 
+# Revision: guest-bathroom toothbrush premise — the apology landed, the toothbrush moved.
 from pathlib import Path
 
 LINE = (
